@@ -15,6 +15,8 @@ Rust and Python reader for SCIEX `.wiff`/`.wiff.scan` legacy mass
 spectrometry data files, with no SCIEX SDK or software dependency.
 Covers the TripleTOF and QTRAP instrument families.
 
+If OpenSXRaw is useful to you, starring the repo helps other people find it.
+
 Documentation: [sigilweaver.app/opensxraw/docs](https://sigilweaver.app/opensxraw/docs)
 
 ## Known issues and gaps
