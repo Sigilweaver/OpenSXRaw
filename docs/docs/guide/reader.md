@@ -45,7 +45,7 @@ position in the `Idx` stream.
   `TOFCalibrationData` stream. QTRAP files carry no calibration body, so
   their `mz` values stay as raw bin values. Neither is accurate m/z: the
   TOF values fail physical checks (known ions, isotope spacing) and some
-  are negative. See Known issues in the README.
+  are negative. See [Known issues](https://github.com/Sigilweaver/OpenSXRaw/blob/main/KNOWN_ISSUES.md).
 - **Precursors**: MS2+ spectra carry a `precursor` whose
   `precursor_native_id` points at the preceding MS1 scan (`None` if no MS1
   has been seen yet). `selected_mz`/`target_mz` come from the
