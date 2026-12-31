@@ -47,8 +47,7 @@ background ions, isotope spacing) and some are negative; QTRAP m/z values
 are raw detector bins. TripleTOF/ZenoTOF files also decode with every scan
 labelled MS2, including survey scans. Do not use OpenSXRaw m/z values for
 identification or accurate-mass work. See
-[Known issues and gaps](https://github.com/Sigilweaver/OpenSXRaw#known-issues-and-gaps)
-in the README.
+[Known issues and gaps](https://github.com/Sigilweaver/OpenSXRaw/blob/main/KNOWN_ISSUES.md).
 :::
 
 ## Next steps

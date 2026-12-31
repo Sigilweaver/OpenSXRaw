@@ -78,8 +78,8 @@ impl IdxRecord {
     }
 
     /// MS level the reader assigns to this scan; the same value as the
-    /// `ms_level` of the matching `SpectrumRecord`. See the crate README's
-    /// known issues for files where this is wrong.
+    /// `ms_level` of the matching `SpectrumRecord`. See the
+    /// repository's `KNOWN_ISSUES.md` for files where this is wrong.
     pub fn ms_level(&self) -> u32 {
         self.ms_level
     }
